@@ -1,6 +1,6 @@
 # Sistema de aquisição de dados para análise de materiais
-
-Trata-se de um conjunto hardware-software para aquisição de dados dos sensores de sistemas de processamento de materiais em altas pressões e altas temperaturas. Esse sistemas são constituídos basicamente de uma prensa hidráulica, usada para aplicação de forças elevadas (várias centenas de tonf) em câmaras de alta pressão, e um sistema elétrico para aquecimento resistivo dos materiais sob pressão.
+![](https://github.com/claudinoac/SADAMAP/blob/master/Doc/systemView.png)
+Conjunto hardware-software para aquisição de dados dos sensores de sistemas de processamento de materiais em altas pressões e altas temperaturas. Esse sistemas são constituídos basicamente de uma prensa hidráulica, usada para aplicação de forças elevadas (várias centenas de tonf) em câmaras de alta pressão, e um sistema elétrico para aquecimento resistivo dos materiais sob pressão.
 
 O hardware é composto de um circuito para condicionamento dos sinais dos sensores, conversores analógico-digitais, filtros e microcontrolador(es).
 O software é uma interface gráfica desenvolvida em python, que irá mostrar em tempo real os gráficos dos sensores, e uma série de ferramentas que irão auxiliar nos experimentos.
